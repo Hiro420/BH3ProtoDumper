@@ -42,7 +42,7 @@ internal class ManagedProtoTagExtractor
                 }
                 catch (AssemblyResolutionException)
                 {
-                    // Specificall this one
+                    // Specifically this one
                     continue;
                 }
 
